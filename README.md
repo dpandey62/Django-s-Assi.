@@ -49,3 +49,49 @@ for x in r:
 # {'length': 10}
 # {'width': 5}
 ```
+
+## 🚀 QUESTION 1 — Are Django Signals sync or async?
+✔ Correct Answer: Django signals are synchronous by default
+
+Your handler executes before the caller continues.
+
+ ✅ Code That PROVES IT
+ 
+core/models.py
+
+core/signals.py
+
+core/views.py
+
+ ✔ Conclusion:
+
+The view waits for the signal → Django signals are synchronous by default.
+
+# 🚀 QUESTION 2 — Do Django Signals run on the same thread?
+
+✔ Correct Answer: YES. Signals run in the same thread as the caller.
+
+✅ Code that PROVES IT
+
+Modify the signal handler:
+
+core/signals.py
+
+core/views.py
+✔ Conclusion:
+
+Signal handler runs in same thread as the view.
+
+# QUESTION 3 — Do Django Signals run inside same DB transaction?
+
+Correct Answer: YES, signals execute inside the same DB transaction by default.
+
+Proof using forced error rollback
+
+core/signals.py
+
+core/views.py
+
+✔ Conclusion:
+
+Because the signal raised inside the atomic() block, the item was NOT saved, proving signals execute inside the same DB transaction.
