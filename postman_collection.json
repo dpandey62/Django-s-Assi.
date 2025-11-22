@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "signals_demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Sync Test",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/sync-test/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "sync-test"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Thread Test",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/thread-test/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "thread-test"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transaction Test",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/transaction-test/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "transaction-test"
+          ]
+        }
+      }
+    }
+  ]
+}
